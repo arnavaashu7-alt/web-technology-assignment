@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dsaCatalog courseCode="34261107" author="Arnav Meena" rollNo="BTTC26O1022">
+  <structure id="DS01">
+    <name>Array</name>
+    <category>Linear Contiguous</category>
+    <accessTime>O(1)</accessTime>
+    <searchTime>O(n)</searchTime>
+    <insertDeleteTime>O(n)</insertDeleteTime>
+    <useCase>Fixed-size indexed storage and fast random access</useCase>
+  </structure>
+  <structure id="DS02">
+    <name>Stack</name>
+    <category>Linear LIFO</category>
+    <accessTime>O(n)</accessTime>
+    <searchTime>O(n)</searchTime>
+    <insertDeleteTime>O(1)</insertDeleteTime>
+    <useCase>Function call stack, undo history, expression evaluation</useCase>
+  </structure>
+  <structure id="DS03">
+    <name>Queue</name>
+    <category>Linear FIFO</category>
+    <accessTime>O(n)</accessTime>
+    <searchTime>O(n)</searchTime>
+    <insertDeleteTime>O(1)</insertDeleteTime>
+    <useCase>Task scheduling, print spooling, BFS traversal</useCase>
+  </structure>
+  <structure id="DS04">
+    <name>Singly Linked List</name>
+    <category>Linear Dynamic</category>
+    <accessTime>O(n)</accessTime>
+    <searchTime>O(n)</searchTime>
+    <insertDeleteTime>O(1)</insertDeleteTime>
+    <useCase>Dynamic memory allocation and frequent insertions/deletions</useCase>
+  </structure>
+</dsaCatalog>

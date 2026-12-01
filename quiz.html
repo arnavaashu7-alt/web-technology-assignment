@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Practice Quiz | DSA Interactive Lab</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-bar">
+      <div class="brand">DSA Interactive Lab</div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="arrays.html">Arrays</a></li>
+          <li><a href="stack-queue.html">Stacks &amp; Queues</a></li>
+          <li><a href="linked-list.html">Linked Lists</a></li>
+          <li><a href="quiz.html" class="active">Practice Quiz</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn btn-secondary" type="button">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Data Structures Knowledge Check</h1>
+      <form id="dsaQuizForm" novalidate>
+        <div style="margin-bottom: 1rem;">
+          <label for="studentName"><strong>Student Name:</strong></label><br />
+          <input type="text" id="studentName" name="studentName" placeholder="Enter your full name" />
+          <div id="nameError" class="error-text"></div>
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label for="q1"><strong>1. Which principle does a Stack follow?</strong></label><br />
+          <select id="q1" name="q1">
+            <option value="">-- Select an answer --</option>
+            <option value="FIFO">First-In, First-Out (FIFO)</option>
+            <option value="LIFO">Last-In, First-Out (LIFO)</option>
+            <option value="RANDOM">Random Access Only</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label for="q2"><strong>2. Time complexity to access an array element by index?</strong></label><br />
+          <select id="q2" name="q2">
+            <option value="">-- Select an answer --</option>
+            <option value="O(1)">O(1)</option>
+            <option value="O(n)">O(n)</option>
+            <option value="O(n^2)">O(n^2)</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom: 1rem;">
+          <label for="q3"><strong>3. Which structure suits printer job scheduling?</strong></label><br />
+          <select id="q3" name="q3">
+            <option value="">-- Select an answer --</option>
+            <option value="Stack">Stack</option>
+            <option value="Queue">Queue</option>
+            <option value="StaticArray">Fixed Static Array</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn">Submit Quiz</button>
+      </form>
+
+      <div id="quizResult" class="status-msg" style="margin-top: 1.25rem;"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Arnav Meena (BTTC26O1022) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

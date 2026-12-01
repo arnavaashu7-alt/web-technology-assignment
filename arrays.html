@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arrays | DSA Interactive Lab</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-bar">
+      <div class="brand">DSA Interactive Lab</div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="arrays.html" class="active">Arrays</a></li>
+          <li><a href="stack-queue.html">Stacks &amp; Queues</a></li>
+          <li><a href="linked-list.html">Linked Lists</a></li>
+          <li><a href="quiz.html">Practice Quiz</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn btn-secondary" type="button">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Arrays Visualizer</h1>
+      <p>
+        An array stores elements at consecutive memory locations. Accessing an element by index
+        takes constant time, while shifting elements during insertion takes linear time.
+      </p>
+
+      <div class="controls">
+        <input type="number" id="arrayValueInput" placeholder="Enter integer value" />
+        <input type="number" id="arrayIndexInput" placeholder="Index (0-based)" min="0" />
+        <button type="button" class="btn" id="arrayAppendBtn">Append</button>
+        <button type="button" class="btn" id="arrayInsertBtn">Insert at Index</button>
+        <button type="button" class="btn btn-secondary" id="arraySearchBtn">Linear Search</button>
+        <button type="button" class="btn btn-secondary" id="arrayResetBtn">Reset</button>
+      </div>
+
+      <div id="arrayVisual" class="visual-box"></div>
+      <p id="arrayStatus" class="status-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Arnav Meena (BTTC26O1022) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

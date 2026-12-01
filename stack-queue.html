@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stacks &amp; Queues | DSA Interactive Lab</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-bar">
+      <div class="brand">DSA Interactive Lab</div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="arrays.html">Arrays</a></li>
+          <li><a href="stack-queue.html" class="active">Stacks &amp; Queues</a></li>
+          <li><a href="linked-list.html">Linked Lists</a></li>
+          <li><a href="quiz.html">Practice Quiz</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn btn-secondary" type="button">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Stack (LIFO) Simulator</h1>
+      <p>Last-In, First-Out: elements are pushed onto and popped from the top.</p>
+      <div class="controls">
+        <input type="text" id="stackInput" placeholder="Element value" />
+        <button type="button" class="btn" id="stackPushBtn">Push</button>
+        <button type="button" class="btn btn-secondary" id="stackPopBtn">Pop</button>
+        <button type="button" class="btn btn-secondary" id="stackPeekBtn">Peek Top</button>
+      </div>
+      <div id="stackVisual" class="visual-box"></div>
+      <p id="stackStatus" class="status-msg"></p>
+    </section>
+
+    <section class="hero">
+      <h1>Queue (FIFO) Simulator</h1>
+      <p>First-In, First-Out: elements enter at the rear and leave from the front.</p>
+      <div class="controls">
+        <input type="text" id="queueInput" placeholder="Element value" />
+        <button type="button" class="btn" id="queueEnqueueBtn">Enqueue</button>
+        <button type="button" class="btn btn-secondary" id="queueDequeueBtn">Dequeue</button>
+        <button type="button" class="btn btn-secondary" id="queueFrontBtn">Front</button>
+      </div>
+      <div id="queueVisual" class="visual-box"></div>
+      <p id="queueStatus" class="status-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Arnav Meena (BTTC26O1022) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

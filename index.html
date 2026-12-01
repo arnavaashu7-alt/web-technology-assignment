@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <title>DSA Lab | Data Structures Learning Portal</title>
+</head>
+<body>
+  <header>
+    <div class="nav-bar">
+      <div class="brand">DSA Interactive Lab</div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="arrays.html">Arrays</a></li>
+          <li><a href="stack-queue.html">Stacks &amp; Queues</a></li>
+          <li><a href="linked-list.html">Linked Lists</a></li>
+          <li><a href="quiz.html">Practice Quiz</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn btn-secondary" type="button">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Core Data Structures Learning Website</h1>
+      <p>
+        Explore linear data structures through step-by-step interactive visualizers,
+        complexity comparisons, and practice checks built for Web Technology Lab (34261107).
+      </p>
+    </section>
+
+    <section class="grid-cards">
+      <article class="card">
+        <div>
+          <h2>Arrays</h2>
+          <p>Contiguous memory elements with O(1) index access and linear search.</p>
+        </div>
+        <a href="arrays.html" class="btn">Open Array Lab</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Stacks &amp; Queues</h2>
+          <p>LIFO push/pop operations alongside FIFO enqueue/dequeue workflows.</p>
+        </div>
+        <a href="stack-queue.html" class="btn">Open Stack &amp; Queue Lab</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Linked Lists</h2>
+          <p>Dynamic nodes linked by references with flexible insertion and removal.</p>
+        </div>
+        <a href="linked-list.html" class="btn">Open Linked List Lab</a>
+      </article>
+
+      <article class="card">
+        <div>
+          <h2>Interactive Quiz</h2>
+          <p>Test your understanding of time complexity and structure behavior.</p>
+        </div>
+        <a href="quiz.html" class="btn">Take Quiz</a>
+      </article>
+    </section>
+
+    <section class="hero">
+      <h2>Structured Data Reference (Loaded from XML)</h2>
+      <p id="xmlStatus" class="status-msg"></p>
+      <div id="xmlTableContainer"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Arnav Meena (BTTC26O1022) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

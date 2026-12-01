@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Linked Lists | DSA Interactive Lab</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-bar">
+      <div class="brand">DSA Interactive Lab</div>
+      <nav aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="arrays.html">Arrays</a></li>
+          <li><a href="stack-queue.html">Stacks &amp; Queues</a></li>
+          <li><a href="linked-list.html" class="active">Linked Lists</a></li>
+          <li><a href="quiz.html">Practice Quiz</a></li>
+        </ul>
+      </nav>
+      <button id="themeToggle" class="btn btn-secondary" type="button">Toggle Theme</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Singly Linked List Visualizer</h1>
+      <p>
+        Each node holds data and a pointer/reference to the next node, starting from the
+        <strong>HEAD</strong> node.
+      </p>
+
+      <div class="controls">
+        <input type="text" id="llInput" placeholder="Node data" />
+        <button type="button" class="btn" id="llInsertHeadBtn">Insert at Head</button>
+        <button type="button" class="btn" id="llInsertTailBtn">Insert at Tail</button>
+        <button type="button" class="btn btn-secondary" id="llDeleteHeadBtn">Delete Head</button>
+        <button type="button" class="btn btn-secondary" id="llTraverseBtn">Traverse</button>
+      </div>
+
+      <div id="llVisual" class="visual-box"></div>
+      <p id="llStatus" class="status-msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Arnav Meena (BTTC26O1022) | Web Technology Lab (34261107)</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
